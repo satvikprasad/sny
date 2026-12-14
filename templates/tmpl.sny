@@ -302,6 +302,47 @@ NodeKind::Doc ->
 				fill: #222;
 				font-weight: 600;
 			}
+			@media (prefers-color-scheme: dark) {
+				html {
+					color-scheme: dark;
+				}
+				body {
+					color: #e5e5e5;
+					background: #111;
+				}
+				a {
+					color: #51a2ff;
+				}
+				blockquote {
+					border-left-color: #444;
+					color: #aaa;
+				}
+				pre {
+					background: #1c1c1c;
+				}
+				.excerpt {
+					background: #1a1a1a;
+				}
+				hr {
+					border-top-color: #333;
+				}
+				#kgraph {
+					background: #111;
+					border-color: #2a2a2a;
+				}
+				.kg-link {
+					stroke: #3a3a3a;
+				}
+				.kg-node circle {
+					fill: #666;
+				}
+				.kg-node:hover circle, .kg-here circle {
+					fill: #51a2ff;
+				}
+				.kg-node:hover text, .kg-here text {
+					fill: #e5e5e5;
+				}
+			}
 			@media (max-width: 73.5rem) {
 				body {
 					display: block;
@@ -339,14 +380,14 @@ NodeKind::Doc ->
 		<nav class="site-nav">
 			<ul>
 				<li><a href="/">home</a></li>
-				<li><a href="/pages/projects">projects</a></li>
-				<li><a href="/pages/startups">startups</a></li>
-				<li><a href="/pages/music">music</a></li>
+				<li><a href="/#experience">experience</a></li>
+				<li><a href="/#projects">projects</a></li>
+				<li><a href="/#music">music</a></li>
 				<li><a href="/brain/main.html">brain</a></li>
 			</ul>
 			<div class="site-nav-foot">
 				<hr>
-				<p>satvikprasad@gatech.edu</p>
+				<p>satvik.prasad@gatech.edu</p>
 			</div>
 		</nav>
 		<main>
