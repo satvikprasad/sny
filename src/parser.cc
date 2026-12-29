@@ -88,6 +88,10 @@ inline md::Node node_from_detail(MD_SPANTYPE type, void *detail,
 
       if (in_source(src, beg, end - beg)) {
         node.text = str::Slice(src, beg, end - beg);
+
+        if (md::is_snippet_src(node.text.to_str(src))) {
+          node.kind = md::NodeKind::Snippet;
+        }
       }
 
       return node;

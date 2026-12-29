@@ -185,6 +185,8 @@ enum class NodeKind : uint8_t {
   CodeBlock,
   Image,
   Video,
+  Snippet,
+  SnippetSrc,
 };
 
 struct Node {
@@ -219,6 +221,15 @@ inline std::string excerpt_path(const std::string &body) {
   size_t beg = path.find_first_not_of(" \t");
 
   return beg == std::string::npos ? path : path.substr(beg);
+}
+
+// A `{{}}` embed is a code snippet, not an excerpt of a note, when it points
+// into a git repository.
+inline bool is_snippet_src(const std::string &body) {
+  const std::string path = excerpt_path(body);
+
+  return path.starts_with("github.com/") ||
+         path.starts_with("https://github.com/");
 }
 
 struct Note {

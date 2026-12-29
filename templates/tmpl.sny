@@ -18,6 +18,13 @@ NodeKind::Excerpt ->
 
 NodeKind::ExcerptNested -> <span class="excerpt-nested">{{}}</span>
 
+NodeKind::Snippet ->
+<div class="snippet">
+	()
+</div>
+
+NodeKind::SnippetSrc -> <a class="snippet-src" href="{{}}">()</a>
+
 NodeKind::Math -> <span class="math">()</span>
 
 NodeKind::MathBlock -> <div class="math-display">()</div>
@@ -185,6 +192,19 @@ NodeKind::Doc ->
 			}
 			.excerpt > :last-child {
 				margin-bottom: 0;
+			}
+			.snippet {
+				margin: 1rem 0;
+			}
+			.snippet-src {
+				font-size: 16px;
+				text-decoration: none;
+			}
+			.snippet-src:hover {
+				text-decoration: underline;
+			}
+			.snippet pre {
+				margin: 0.25rem 0 0;
 			}
 			/* The graph sits in the gutter left of the text and is dropped when there is no room. */
 			#graph {
