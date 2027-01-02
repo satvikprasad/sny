@@ -290,6 +290,7 @@ NodeKind::Doc ->
 		<nav class="site-nav">
 			<ul>
 				<li><a href="/">home</a></li>
+				<li><a href="/brain/blog/index.html">blog</a></li>
 				<li><a href="/brain/main.html">brain</a></li>
 				<li><a href="/brain/work/index.html">work</a></li>
 			</ul>
